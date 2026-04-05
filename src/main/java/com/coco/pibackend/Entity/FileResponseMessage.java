@@ -1,0 +1,10 @@
+package com.coco.pibackend.Entity;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+public class FileResponseMessage {
+    private String message;
+}
